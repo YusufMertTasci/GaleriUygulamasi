@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GaleriUygulamasi", "GaleriUygulamasi\GaleriUygulamasi.csproj", "{2AED43B1-7E78-431F-9839-00CB91DEBBAE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2AED43B1-7E78-431F-9839-00CB91DEBBAE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2AED43B1-7E78-431F-9839-00CB91DEBBAE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2AED43B1-7E78-431F-9839-00CB91DEBBAE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2AED43B1-7E78-431F-9839-00CB91DEBBAE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7C84BA6E-40DC-4E8C-BC3F-A85819739C62}
+	EndGlobalSection
+EndGlobal
