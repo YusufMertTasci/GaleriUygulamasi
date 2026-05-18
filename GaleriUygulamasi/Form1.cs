@@ -82,20 +82,33 @@ namespace GaleriUygulamasi
             }
         }
 
-        
+
+       
         private void btnSil_Click(object sender, EventArgs e)
         {
-            
+           
+            if (secilenId == 0)
+            {
+                MessageBox.Show("Lütfen önce tablodan silinecek araca ÇİFT TIKLAYIN!");
+                return;
+            }
+
             Arac p = (from x in db.Araclar
                       where x.AracID == secilenId
                       select x).FirstOrDefault();
 
+           
             if (p != null)
             {
                 db.Araclar.Remove(p);
                 db.SaveChanges();
 
-                MessageBox.Show("Araç silindi!");
+                MessageBox.Show("Araç başarıyla silindi!");
+
+                txtMarka.Clear(); txtModel.Clear(); txtYil.Clear();
+                txtPlaka.Clear(); txtFiyat.Clear(); txtDurum.Clear();
+                secilenId = 0;
+
                 Listele();
             }
         }

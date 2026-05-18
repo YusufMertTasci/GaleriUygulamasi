@@ -39,14 +39,14 @@
             // 
             // txtAdSoyad
             // 
-            this.txtAdSoyad.Location = new System.Drawing.Point(595, 88);
+            this.txtAdSoyad.Location = new System.Drawing.Point(609, 88);
             this.txtAdSoyad.Name = "txtAdSoyad";
             this.txtAdSoyad.Size = new System.Drawing.Size(100, 22);
             this.txtAdSoyad.TabIndex = 0;
             // 
             // txtTelefon
             // 
-            this.txtTelefon.Location = new System.Drawing.Point(595, 174);
+            this.txtTelefon.Location = new System.Drawing.Point(609, 174);
             this.txtTelefon.Name = "txtTelefon";
             this.txtTelefon.Size = new System.Drawing.Size(100, 22);
             this.txtTelefon.TabIndex = 1;
